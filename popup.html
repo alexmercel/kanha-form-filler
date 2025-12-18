@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 450px;
+      padding: 15px;
+      background: #f5f5f5;
+    }
+    .form-group {
+      margin-bottom: 12px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 4px;
+      font-size: 13px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 12px;
+    }
+    .button-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    button {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 12px;
+    }
+    #fillBtn {
+      background-color: #4CAF50;
+      color: white;
+    }
+    #fillBtn:hover {
+      background-color: #45a049;
+    }
+    #clearBtn {
+      background-color: #f44336;
+      color: white;
+    }
+    #editBtn {
+      background-color: #2196F3;
+      color: white;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    #editBtn:hover {
+      background-color: #0b7dda;
+    }
+    #validateBtn {
+      background-color: #FF9800;
+      color: white;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    #validateBtn:hover {
+      background-color: #e68900;
+    }
+    #actionButtons {
+      display: none;
+      margin-bottom: 10px;
+    }
+    #validationSection {
+      margin-bottom: 15px;
+    }
+    .title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #333;
+    }
+    .row-selector {
+      background: #e3f2fd;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 15px;
+    }
+    .info-text {
+      font-size: 11px;
+      color: #666;
+      margin-top: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="title">Kanha Tatkal Bot</div>
+  
+  <div id="validationSection">
+    <div class="form-group">
+      <label for="licenseKey">License Key:</label>
+      <input type="password" id="licenseKey" placeholder="Enter license key">
+    </div>
+    
+    <button id="validateBtn">Validate Key</button>
+  </div>
+  
+  <div class="button-group" id="actionButtons">
+    <button id="fillBtn">Fill Form</button>
+  </div>
+  
+  <button id="editBtn">Edit Data</button>
+</body>
+<script src="popup.js"></script>
+</html>

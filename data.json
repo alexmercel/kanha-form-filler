@@ -1,0 +1,47 @@
+[
+    {
+    "name": "Name",
+    "gender": "M",
+    "age": "1",
+    "fatherName": "father's name",
+    "nationality": "in",
+    "idProof": "Others",
+    "idNumber": "123456789012"
+  },
+  {
+    "name": "person",
+    "gender": "M",
+    "age": "61",
+    "fatherName": "lorem",
+    "nationality": "in",
+    "idProof": "Others",
+    "idNumber": "123456789012"
+  },
+  {
+    "name": "Person1",
+    "gender": "F",
+    "age": "55",
+    "fatherName": "lorem",
+    "nationality": "in",
+    "idProof": "Others",
+    "idNumber": "123456789012"
+  },
+  {
+    "name": "person2",
+    "gender": "M",
+    "age": "35",
+    "fatherName": "lorem",
+    "nationality": "in",
+    "idProof": "Others",
+    "idNumber": "123456789012"
+  },
+  {
+    "name": "person3",
+    "gender": "M",
+    "age": "35",
+    "fatherName": "lorem",
+    "nationality": "in",
+    "idProof": "Driving Licence",
+    "idNumber": "123456789012"
+  }
+]
