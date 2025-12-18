@@ -13,16 +13,10 @@ A Chrome extension that automates filling tourist details on the Kanha Tiger Res
 
 ## 🚀 Installation
 
-### Option 1: Load Unpacked (Development)
 1. Download or clone this repository
 2. Open Chrome and go to `chrome://extensions/`
 3. Enable "Developer mode" (top right)
 4. Click "Load unpacked" and select the `kanha-form-filler` folder
-
-### Option 2: Install CRX (Sharing)
-1. Use the provided `.crx` file
-2. Drag and drop it into `chrome://extensions/`
-3. Note: CRX files may be blocked by Chrome for security - use unpacked loading instead
 
 ## 📖 Usage
 
@@ -46,16 +40,6 @@ A Chrome extension that automates filling tourist details on the Kanha Tiger Res
 3. Enter license key and validate
 4. Click "Fill Form" to automatically populate tourist details
 5. Review and submit the booking
-
-## 🔑 License Keys
-
-The extension uses a secure licensing system. Contact the developer to obtain license keys. Each key has usage limits to prevent abuse.
-
-Available keys include combinations like:
-- `tiger2025`
-- `kanhatiger`
-- `tigerkanha`
-- `safari2025`
 
 ## 🛠️ Development
 
@@ -104,7 +88,7 @@ This project is for educational and personal use. Commercial use requires permis
 
 - Use at your own risk
 - Ensure compliance with booking site terms of service
-- Developer is not responsible for any issues with bookings
+- Developer is not responsible for any issues with bookings or any misuse of the bot.
 
 ## 📞 Support
 
